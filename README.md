@@ -50,7 +50,7 @@ https://www.kaggle.com/models/kushsaha/flood-segmentation-model-aisehack
 
 ## Notebook
 View here:  
-https://www.kaggle.com/code/saanvibeledenaga/notebook60119a9f0a
+https://www.kaggle.com/code/saanvibeledenaga/aquasentinels-top-model-phase-2-aisehack
 
 ---
 
