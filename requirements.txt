@@ -1,0 +1,6 @@
+torch
+numpy
+pandas
+rasterio
+tqdm
+segmentation-models-pytorch
